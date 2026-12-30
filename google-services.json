@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "797562974697",
+    "project_id": "elly-96a91",
+    "storage_bucket": "elly-96a91.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797562974697:android:cc642c0cc683d5764a9b78",
+        "android_client_info": {
+          "package_name": "Com.elly.social"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIhq2PW4joGVmigQvWVtc_Gkig-7OXPB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
